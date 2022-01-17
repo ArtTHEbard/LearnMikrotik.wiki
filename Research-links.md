@@ -6,12 +6,15 @@
 
 ## Configuring a VPN using SSTP, OpenVPN, and ZeroTier.
 
+https://systemzone.net/mikrotik-site-to-site-sstp-vpn-setup-with-routeros-client/
 
 ## Enable logging on MikroTik to a remote system.
 
+https://wiki.mikrotik.com/wiki/Manual:System/Log
 
 ## Layer 7 filtering
 
+https://wiki.mikrotik.com/wiki/Manual:IP/Firewall/L7
 
 ## Creating an HTTPS proxy
 
@@ -20,5 +23,7 @@
 
 
 ## Configure VLANS for Guest WIFI, orgs PCs, orgs credit card processing machine (a PC can simulate the credit card machine)
+
+https://wiki.mikrotik.com/wiki/Manual:Interface/VLAN
 
 
