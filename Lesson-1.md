@@ -36,4 +36,3 @@
   * 30 MBp/s at 2.4, 90 MBp/s at 5
   * Allows for IPSec Tunneling
   * Price: 20-30 USD
-## Winbox Tool
