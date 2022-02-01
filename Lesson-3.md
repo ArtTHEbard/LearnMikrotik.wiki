@@ -1,3 +1,5 @@
+
+***
 ## Setting up a Guest Network
 ### Security Profile
 The first step is to create a custom set of settings, referred to as a security profile, that will manage how your network is protected, as well as how it is accessed. 
@@ -59,3 +61,7 @@ Now we will create some security rules for the guest network to prevent it from 
   * In the DST.Address field, enter "192.168.88.0/24". This should be your private network address. 
   * Near the bottom, select Action, and in the drop down menu that appears, select Drop. 
   * Add a comment noting this as a Guest Wifi Firewall Rule, for organizational purposes. 
+* Back in the main Filter Rules tab, locate the new firewall rule you created, and click and drag the rule up to position six, just below the rule labeled "Drop all not coming from LAN".
+  * If you have added other firewall rules, this positioning may look different for you. 
+
+***
