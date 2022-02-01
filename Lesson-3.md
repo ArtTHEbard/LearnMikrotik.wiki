@@ -37,7 +37,7 @@ Our next step is to create a separate wireless bridge. A "bridge" is a networkin
 Our next step is to create a special block of network addresses for your guests to use. This is continuing the trend of complete separation of guest and private networks. 
 * Navigate to the IP menu on the left hand column. In the drop down menu that appears, select Addresses. 
 * Select Add New. Use the following Options. 
-  * Under the Addresses field, enter "10.10.1.0/24"
+  * Under the Addresses field, enter "10.10.1.1/24"
   * Under the Interface drop down, select the Guest bridge we created. 
   * Make a comment in the Comments field labeling this range as the Guest IP Range. 
 
