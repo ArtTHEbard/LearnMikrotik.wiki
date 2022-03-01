@@ -70,4 +70,21 @@ The first step is to configure the Server side of OpenVPN. This involves creatin
 
 * In the PPP menu select the secrets tab and then add a new secret.This new secret will be the VPN User.
 * Name the user and add a password, in Services select ovpn and in profile select vpn_profile.
+* If you wish to create more users you can do so here.
 
+***
+## Configuring OpenVPN for Client computer
+
+### Installing OpenVPN
+
+* To install OpenVPN you need to go to OpenVPNS website and download the OpenVPN installer.
+* Ensure you are downloading the correct installer for your operating system.
+
+### Configuring OpenVPN
+
+* Go to the file location for open VPN using file explorer. It should be located in C:\Program Files\OpenVPN
+* From here go into sample config and coppy the client configuration file to config and open it using the text editor of your choice, we use notepad. it also needs to be opened using admin mode to save changes.
+* From here you need to edit the presets and rename the file to match your settings.
+* Bellow is a photo of the configuration file we used.
+* You also need to move the certs that were exported earlier into the configuration file.
+* Once this is setup you will be able to use the connect function on OpenVPN to connect to the VPN this will be located in the bottom right on windows.
