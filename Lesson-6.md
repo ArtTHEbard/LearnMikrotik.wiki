@@ -60,5 +60,14 @@ The first step is to configure the Server side of OpenVPN. This involves creatin
 * Navigate to IP menu on the left side  and then to the pool tab.
 * Select add new pool set the desired name and address pool. For ours we name it VPN_pool and used a different IP address to distinguish it from local traffic. 
 
-###
+### Creating User Profile
+
+* In the left menu  select PPP and then select the profile tab.
+* Create a new profile and name it vpn_profile and set its local adress to the vpn_pool we previously created the Local address will need to be the gateway for the vpn_pool set of addresses. 
+* Click apply and then OK
+
+### User configuration
+
+* In the PPP menu select the secrets tab and then add a new secret.This new secret will be the VPN User.
+* Name the user and add a password, in Services select ovpn and in profile select vpn_profile.
 
