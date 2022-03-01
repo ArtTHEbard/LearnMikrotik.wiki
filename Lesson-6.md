@@ -85,6 +85,6 @@ The first step is to configure the Server side of OpenVPN. This involves creatin
 * Go to the file location for open VPN using file explorer. It should be located in C:\Program Files\OpenVPN
 * From here go into sample config and coppy the client configuration file to config and open it using the text editor of your choice, we use notepad. it also needs to be opened using admin mode to save changes.
 * From here you need to edit the presets and rename the file to match your settings.
-* Bellow is a photo of the configuration file we used.
+* This is the config file we [used](https://github.com/ArtTHEbard/LearnMikrotik/blob/gh-pages/client%20config.txt) .
 * You also need to move the certs that were exported earlier into the configuration file.
 * Once this is setup you will be able to use the connect function on OpenVPN to connect to the VPN this will be located in the bottom right on windows.
