@@ -7,7 +7,7 @@ The first step is to configure the Server side of OpenVPN. This involves creatin
 ### Creating TLS Certs for CA, Server and Client
 
 ### CA Cert
-*Navigate to the systems menu on the left hand side, and select the "Certificates" menu.
+* Navigate to the systems menu on the left hand side, and select the "Certificates" menu.
 * Select add new certificate (this may be a + sign in some versions)
 * Create the CA cert this will be for your certificate authority.
  * Fill out the fields in general being sure to accurately fill in the information about country,State,Locality,Organization and unit. This information will need to match in all of your certs. The Name and common name will be what the certificate is saved as.
