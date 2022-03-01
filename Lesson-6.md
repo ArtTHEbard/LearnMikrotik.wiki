@@ -4,7 +4,8 @@
 ##  OpenVPN Server Configuration in MikroTik Router 
 The first step is to configure the Server side of OpenVPN. This involves creating TLS Certs, enabling and configuring The server and then creating the OpenVPN users. This will be broken down into the following three steps.
 
-### Creating TLS Certs for CA, Server and Client
+***
+## Creating TLS Certs for CA, Server and Client
 
 ### CA Cert
 * Navigate to the systems menu on the left hand side, and select the "Certificates" menu.
@@ -37,8 +38,27 @@ The first step is to configure the Server side of OpenVPN. This involves creatin
 * To export the certs you need to open each cert and select export.
 * The exported certs can now be found in the file section located on the left menu select. 
 * From here you want to download the cert_export_CA.crt, cert_export_Client.crt and cert_export_Client.key
+* Locate these files and note it for later. It will most likely be in downloads.
 
+***
 ## Enabling and configuring OpenVPN
 
-## Setting up OpenVPN Users
+* On the left menu select PPP then select the interface tab.
+* Select the OVPN Server button. from here you can configure and enable your OpenVPN server.
+* Enable OpenVPN by ensuring the enable checkbox is marked at the top of the page.
+* We set the port to 443 and ensure that mode was set to IP.
+* Next we made sure that the Certificate drop down was pointed the Server and the Require Client Certificate box was selected.
+* in the Auth section we selected only sha1 and for cipher we selected only aes256
+* Once you select OK your OpenVPN server will be up but we still need to configure users and addresses for it to use.
+
+***
+## Setting up OpenVPN Address Pools, and Users
+
+### IP Pool Configuration
+
+* As we did in a previous lesson we will be making a new address pool specifically for the VPN users.
+* Navigate to IP menu on the left side  and then to the pool tab.
+* Select add new pool set the desired name and address pool. For ours we name it VPN_pool and used a different IP address to distinguish it from local traffic. 
+
+###
 
