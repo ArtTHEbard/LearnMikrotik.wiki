@@ -119,6 +119,28 @@ The first step is to configure the Server side of OpenVPN. This involves creatin
 * Go to my.zerotier.com and register an account.
 * Select the Create A Network button, locate the Network ID for later
 
-## Downloading and installing Zerotier 
+## Downloading Zero tier 
 
-* In the RouterOS menu locate "Extra Packages tab
+* In the System menu and go into the packages tab and select check for updates and ensure your channel is se tot development.
+* Now to go mikrotik.com/download and download the extra packages for the 7.2rc4 testing version.
+* Unzip the package and extract the zerotier.npk file now go into the files menu and upload that file.
+* Reboot your router and you will be able to see the zero tier package.
+* We are going to be using the CLI terminal to complete the rest of this setup.
+
+## Installing and Configuring Zero tier
+
+* in the top right select the button that says terminal and enter the following commands.
+* "zerotier/enable zt1"
+* " zerotier/interface/add network=1d7193940(set this to your ID from earlier)4912b40 instance=zt1 "
+* "zerotier/interface/print" This command will verify that it is running.
+* These next two commands allow this zerotier through the firewall
+* "add action=accept chain=forward in-interface=zerotier1 place-before=0"
+* "add action=accept chain=input in-interface=zerotier1 place-before=0"
+
+## Join Computer to  Zero tier
+
+* On the Zerotier website go to download and download it for your desired device.
+* Run the installer and open the program.
+* Enter your network ID into the join network option and click join network. 
+*  On the Zerotier website you can now authorize the new device.
+
