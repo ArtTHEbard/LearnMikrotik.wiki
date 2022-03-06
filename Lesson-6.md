@@ -88,3 +88,7 @@ The first step is to configure the Server side of OpenVPN. This involves creatin
 * This is the config file we [used](https://github.com/ArtTHEbard/LearnMikrotik/blob/gh-pages/client%20config.txt) .
 * You also need to move the certs that were exported earlier into the configuration file.
 * Once this is setup you will be able to use the connect function on OpenVPN to connect to the VPN this will be located in the bottom right on windows.
+
+
+# SSTP VPN Setup
+***
