@@ -92,3 +92,33 @@ The first step is to configure the Server side of OpenVPN. This involves creatin
 
 # SSTP VPN Setup
 ***
+
+## Configuring and enabling SSTP Server
+
+* This will use the created in the OpenVPN portion of this guide.
+* Go to the PPP menu and from there select the interface tab.
+* Click the SSTP Server button this will bring you to the configuration and enabling menu.
+* Ensure the enable box is checked, ennsure the TCP Port 443 is assigned in the port field, set authentication to on mschap2, Certificate menu should point to Server, set the TLS version to "only-1.2" , uncheck verify client cert, check Force AES and PFS.
+* Hit apply and OK and your SSTP server will be up and running with those configurations.
+* To create users for this you can do the same thing as above however set the service to sstp.
+
+## SSTP Client Configuration
+
+* On the left side menu select the Interface menu.
+* Select the add new button and click SSTP client.
+* In the General tab enter your desired name.
+* Moved to the Dial out tab and enter the routers public address in the "Connect To" option.
+* Port should be set to 443, ensure Verify Server Address from Certificate box is checked as well as PFS, Enter the Username and password for the user you wish to use SSTP, Ensuer only mschap2 is allowed then hit apply and OK.
+* SSTP is not up an drunning and you can see the connection in the PPP menu under Active Connections.
+
+# Zero Tier
+***
+
+## Registering and Creating a Zero tier Network
+
+* Go to my.zerotier.com and register an account.
+* Select the Create A Network button, locate the Network ID for later
+
+## Downloading and installing Zerotier 
+
+* In the RouterOS menu locate "Extra Packages tab
